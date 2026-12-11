@@ -23,7 +23,7 @@ vocabulary lists and exercise sheets. Generic language learning apps offer a
 more engaging experience, but do not necessarily cover the vocabulary and
 grammar kids need for the next school test.
 
-That led me to combine both and build English Quest — from the initial product
+That led me to combine both and build English Quest, from the initial product
 concept and UX design through to the technical implementation and the content
 itself.
 
@@ -47,8 +47,8 @@ language practice with reading and listening comprehension.
 
 ### Interactive exercises
 
-Six exercise formats — flashcards, sentence building, multiple choice, fill the
-gap, grammar choice and a timed speed round — bring variety to the learning
+Six exercise formats - flashcards, sentence building, multiple choice, fill the
+gap, grammar choice and a timed speed round - bring variety to the learning
 experience and let kids practise what they have learned in different ways.
 Watching the kids actually use the app challenged several of my initial design
 decisions and changed how the exercises work. Every sentence-builder word bank
