@@ -1,0 +1,110 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy: #1a1a2e;
+  --color-anthracite: #16213e;
+  --color-surface: #0f3460;
+  --color-gold: #f59e0b;
+  --color-correct: #22c55e;
+  --color-wrong: #ef4444;
+  --color-cyan: #06b6d4;
+  --color-text: #e2e8f0;
+  --color-muted: #94a3b8;
+  --font-family-sans: "Inter", system-ui, sans-serif;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #1a1a2e;
+  color: #e2e8f0;
+  font-family: "Inter", system-ui, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  20%       { transform: translateX(-6px); }
+  40%       { transform: translateX(6px); }
+  60%       { transform: translateX(-4px); }
+  80%       { transform: translateX(4px); }
+}
+
+@keyframes popIn {
+  0%   { opacity: 0; transform: scale(0.8) translateY(-8px); }
+  60%  { opacity: 1; transform: scale(1.05) translateY(0); }
+  100% { transform: scale(1); }
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; }
+  to   { opacity: 0; }
+}
+
+.animate-fade-in-up  { animation: fadeInUp 0.35s ease forwards; }
+.animate-shake       { animation: shake 0.4s ease; }
+.animate-pop-in      { animation: popIn 0.3s ease forwards; }
+.animate-fade-out    { animation: fadeOut 0.4s ease 1.2s forwards; }
+
+@keyframes timeoutFlash {
+  0%   { opacity: 0; transform: scale(0.95); }
+  15%  { opacity: 1; transform: scale(1); }
+  75%  { opacity: 1; }
+  100% { opacity: 0; }
+}
+.animate-timeout-flash { animation: timeoutFlash 1.4s ease forwards; }
+
+@keyframes correctGlow {
+  0%   { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+  40%  { box-shadow: 0 0 0 6px rgba(34, 197, 94, 0.35); }
+  100% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0); }
+}
+.animate-correct-glow { animation: correctGlow 0.6s ease forwards; }
+
+/*
+  The streak overlay (MilestoneOverlay): drops in, holds, fades out on its own.
+  The timings match the 2000 ms timer in the component — if one changes, change
+  both, or the badge disappears before or after it has gone.
+*/
+@keyframes milestone {
+  0%   { opacity: 0; transform: translateY(16px) scale(0.9); }
+  12%  { opacity: 1; transform: translateY(0) scale(1.04); }
+  20%  { transform: translateY(0) scale(1); }
+  80%  { opacity: 1; }
+  100% { opacity: 0; transform: translateY(8px); }
+}
+.animate-milestone { animation: milestone 2s ease forwards; }
+
+/*
+  Respect the system setting. A child who has asked for less motion still gets
+  every reward — the badge and the cards appear, they just do not move.
+*/
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in-up,
+  .animate-shake,
+  .animate-pop-in,
+  .animate-timeout-flash,
+  .animate-correct-glow,
+  .animate-milestone {
+    animation: none;
+  }
+  /* Without its animation the badge would never fade; the timer still removes it. */
+  .animate-milestone { opacity: 1; }
+  /* These two are built to end invisible, so they must not be left showing. */
+  .animate-fade-out { opacity: 0; }
+}

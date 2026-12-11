@@ -1,0 +1,121 @@
+/* English Quest Design System — generated from tokens.json */
+
+:root, [data-theme="night"] {
+  --navy: #1a1a2e;
+  --anthracite: #16213e;
+  --panel: #0f182d;
+  --chip: #111a2e;
+  --well: #0f0f1a;
+  --field: #0b1020;
+  --row-open: #1b1a10;
+  --popover: #0f1a33;
+  --slate-100: oklch(96.8% 0.007 247.896);
+  --slate-200: oklch(92.9% 0.013 255.508);
+  --slate-300: oklch(86.9% 0.022 252.894);
+  --slate-400: oklch(70.4% 0.04 256.788);
+  --slate-500: oklch(55.4% 0.046 257.417);
+  --slate-600: oklch(44.6% 0.043 257.281);
+  --slate-700: oklch(37.2% 0.044 257.287);
+  --slate-800: oklch(27.9% 0.041 260.031);
+  --slate-900: oklch(20.8% 0.042 265.755);
+  --slate-950: oklch(12.9% 0.042 264.695);
+  --amber-200: oklch(92.4% 0.12 95.746);
+  --amber-300: oklch(87.9% 0.169 91.605);
+  --amber-400: oklch(82.8% 0.189 84.429);
+  --amber-500: oklch(76.9% 0.188 70.08);
+  --amber-600: oklch(66.6% 0.179 58.318);
+  --amber-700: oklch(55.5% 0.163 48.998);
+  --amber-800: oklch(47.3% 0.137 46.201);
+  --amber-900: oklch(41.4% 0.112 45.904);
+  --amber-950: oklch(27.9% 0.077 45.635);
+  --cyan-300: oklch(86.5% 0.127 207.078);
+  --cyan-400: oklch(78.9% 0.154 211.53);
+  --cyan-500: oklch(71.5% 0.143 215.221);
+  --cyan-600: oklch(60.9% 0.126 221.723);
+  --cyan-700: oklch(52% 0.105 223.128);
+  --cyan-800: oklch(45% 0.085 224.283);
+  --cyan-900: oklch(39.8% 0.07 227.392);
+  --cyan-950: oklch(30.2% 0.056 229.695);
+  --green-200: oklch(92.5% 0.084 155.995);
+  --green-300: oklch(87.1% 0.15 154.449);
+  --green-400: oklch(79.2% 0.209 151.711);
+  --green-500: oklch(72.3% 0.219 149.579);
+  --green-600: oklch(62.7% 0.194 149.214);
+  --green-700: oklch(52.7% 0.154 150.069);
+  --green-900: oklch(39.3% 0.095 152.535);
+  --green-950: oklch(26.6% 0.065 152.934);
+  --red-200: oklch(88.5% 0.062 18.334);
+  --red-300: oklch(80.8% 0.114 19.571);
+  --red-400: oklch(70.4% 0.191 22.216);
+  --red-500: oklch(63.7% 0.237 25.331);
+  --red-600: oklch(57.7% 0.245 27.325);
+  --red-700: oklch(50.5% 0.213 27.518);
+  --red-800: oklch(44.4% 0.177 26.899);
+  --red-900: oklch(39.6% 0.141 25.723);
+  --red-950: oklch(25.8% 0.092 26.042);
+  --emerald-400: oklch(76.5% 0.177 163.223);
+  --emerald-500: oklch(69.6% 0.17 162.48);
+  --emerald-700: oklch(50.8% 0.118 165.612);
+  --emerald-800: oklch(43.2% 0.095 166.913);
+  --emerald-950: oklch(26.2% 0.051 172.552);
+  --purple-700: oklch(49.6% 0.265 301.924);
+  --purple-900: oklch(38.1% 0.176 304.987);
+  --rose-700: oklch(51.4% 0.222 16.935);
+  --blue-700: oklch(48.8% 0.243 264.376);
+  --orange-600: oklch(64.6% 0.222 41.116);
+  --teal-600: oklch(60% 0.118 184.704);
+  --white: #ffffff;
+  --shadow-welcome: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+  --shadow-popover: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  --ring-open: 0 0 0 1px rgba(251, 191, 36, 0.28);
+  --glow-correct: 0 0 0 6px rgba(34, 197, 94, 0.35);
+}
+
+:root {
+  --space-1: 4px;
+  --space-1\.5: 6px;
+  --space-2: 8px;
+  --space-2\.5: 10px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 8px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-full: 9999px;
+  --width-exercise: 672px;
+  --width-welcome: 768px;
+  --width-hub: 1024px;
+  --width-character: 300px;
+  --width-action: 128px;
+  --width-tooltip: 288px;
+  --font-sans: "Inter", system-ui, sans-serif;
+  --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+.speed-prompt { font-family: var(--font-sans); font-size: 48px; line-height: 1; font-weight: 700; letter-spacing: 0.025em; }
+.score { font-family: var(--font-sans); font-size: 36px; line-height: 40px; font-weight: 700; }
+.wordmark { font-family: var(--font-sans); font-size: 30px; line-height: 36px; font-weight: 700; letter-spacing: 0.025em; }
+.stamp { font-family: var(--font-sans); font-size: 30px; line-height: 36px; font-weight: 700; }
+.choice { font-family: var(--font-sans); font-size: 24px; line-height: 32px; font-weight: 700; }
+.sentence { font-family: var(--font-sans); font-size: 24px; line-height: 1.625; font-weight: 400; }
+.question { font-family: var(--font-sans); font-size: 20px; line-height: 28px; font-weight: 600; }
+.heading-sm { font-family: var(--font-sans); font-size: 20px; line-height: 28px; font-weight: 400; }
+.word { font-family: var(--font-sans); font-size: 18px; line-height: 28px; font-weight: 700; letter-spacing: 0.025em; }
+.row-title { font-family: var(--font-sans); font-size: 16px; line-height: 24px; font-weight: 700; }
+.speech { font-family: var(--font-sans); font-size: 18px; line-height: 1.625; font-weight: 400; }
+.body { font-family: var(--font-sans); font-size: 16px; line-height: 1.6; font-weight: 400; }
+.button { font-family: var(--font-sans); font-size: 16px; line-height: 24px; font-weight: 600; }
+.label { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 600; }
+.small { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 400; }
+.german { font-family: var(--font-sans); font-size: 14px; line-height: 20px; font-weight: 400; font-style: italic; }
+.rule { font-family: var(--font-mono); font-size: 16px; line-height: 1.6; font-weight: 400; }
+.eyebrow { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.1em; }
+.tag { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 700; letter-spacing: 0.025em; }
+.meta { font-family: var(--font-sans); font-size: 12px; line-height: 16px; font-weight: 400; }

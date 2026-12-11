@@ -1,0 +1,237 @@
+/* ─────────────────────────────────────────────────────────────────────────────
+ * English Quest — Design Tokens
+ *
+ * Mood: a teenage thief-academy. Deep candle-lit night, warm gold on cold
+ * navy, leather + parchment, banners + keys. The surfaces are dark; the
+ * highlights are warm. Nothing is bright; everything glows.
+ * glows.
+ *
+ * Source: src/index.css (Tailwind v4 @theme) — extended.
+ * Substitution: fonts loaded via Google Fonts CDN (see below). If you want
+ * licensed local files, replace the @import block.
+ * ────────────────────────────────────────────────────────────────────────── */
+
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=JetBrains+Mono:wght@500;700&display=swap");
+
+:root {
+  /* ── Surfaces (the dark) ───────────────────────────────────────────────── */
+  --eq-ink-900: #0f0f1a;      /* deepest — used for word-bank wells */
+  --eq-ink-800: #1a1a2e;      /* navy — page background */
+  --eq-ink-700: #16213e;      /* anthracite — card background */
+  --eq-ink-600: #0f3460;      /* deep blue — accent surface */
+  --eq-ink-500: #1f2a44;      /* hover surface */
+  --eq-ink-400: #2a3958;      /* border / divider */
+
+  /* ── Foreground / type ─────────────────────────────────────────────────── */
+  --eq-fg-1: #ffffff;         /* primary heading + button text on dark */
+  --eq-fg-2: #e2e8f0;         /* body text — slate-200 */
+  --eq-fg-3: #cbd5e1;         /* secondary — slate-300 */
+  --eq-fg-4: #94a3b8;         /* muted, captions — slate-400 */
+  --eq-fg-5: #64748b;         /* low-contrast meta — slate-500 */
+  --eq-fg-6: #475569;         /* lowest — placeholder, disabled */
+
+  /* ── Amber: the candle ─────────────────────────────────────────────────── */
+  /* Brand primary. The warm glow against the dark. */
+  --eq-gold-50:  #fef3c7;
+  --eq-gold-100: #fde68a;
+  --eq-gold-200: #fcd34d;     /* amber-300 — button hover */
+  --eq-gold-300: #fbbf24;     /* amber-400 — primary button rest */
+  --eq-gold-400: #f59e0b;     /* amber-500 — primary brand accent */
+  --eq-gold-500: #d97706;     /* amber-600 — secondary button */
+  --eq-gold-600: #b45309;     /* amber-700 — borders */
+  --eq-gold-glow: rgba(245, 158, 11, 0.16);
+  --eq-gold-deep: rgba(245, 158, 11, 0.06);
+
+  /* ── Cyan: the clue ────────────────────────────────────────────────────── */
+  /* Story / narrative accent. Cool counterpart to gold. */
+  --eq-cyan-400: #22d3ee;
+  --eq-cyan-500: #06b6d4;
+  --eq-cyan-600: #0891b2;
+  --eq-cyan-700: #155e75;     /* default story-card border */
+  --eq-cyan-800: #164e63;
+  --eq-cyan-900: #0e3a44;
+
+  /* ── Semantic ──────────────────────────────────────────────────────────── */
+  --eq-correct: #22c55e;      /* green-500 */
+  --eq-correct-bg: #052e16;   /* green-950 */
+  --eq-correct-bd: #15803d;   /* green-700 */
+  --eq-wrong: #ef4444;        /* red-500 */
+  --eq-wrong-bg: #450a0a;     /* red-950 */
+  --eq-wrong-bd: #b91c1c;     /* red-700 */
+
+  /* ── Character accent colours ──────────────────────────────────────────── */
+  /* Tied to story characters. NEVER repurpose for unrelated UI. */
+  --eq-gabe: #1d4ed8;         /* blue-700 — Gabe (player character) */
+  --eq-caspian: #6d28d9;      /* purple-700 — Director Crook (mentor) */
+  --eq-penelope: #be123c;     /* rose-700 — Grammar Coach */
+  --eq-amira: #047857;        /* emerald-700 — Speed Challenges */
+  --eq-crims: #ea580c;        /* orange-600 — Ade & Ede (twins) */
+
+  /* ── Type: families ────────────────────────────────────────────────────── */
+  /* Display: Cormorant Garamond — used SPARINGLY for stamp/mission titles
+   * and decorative moments. Body: Inter — everything else.
+   * Mono: JetBrains Mono — grammar rules + key callouts.
+   *
+   * SUBSTITUTION FLAG: the codebase ships Inter only. Cormorant and JetBrains
+   * Mono are net-new picks meant to bring out the "academy / cipher" feel.
+   * Confirm with brand before locking. */
+  --eq-font-display: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --eq-font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --eq-font-mono: "JetBrains Mono", ui-monospace, "SF Mono", Menlo, monospace;
+
+  /* ── Type: scale ───────────────────────────────────────────────────────── */
+  /* Tuned to the existing app — see Flashcard prompt 18px bold, Hero 30px */
+  --eq-text-xs: 12px;
+  --eq-text-sm: 14px;
+  --eq-text-base: 16px;
+  --eq-text-md: 18px;
+  --eq-text-lg: 20px;
+  --eq-text-xl: 24px;
+  --eq-text-2xl: 30px;
+  --eq-text-3xl: 36px;
+  --eq-text-4xl: 48px;
+  --eq-text-5xl: 60px;        /* SpeedRound prompt */
+
+  /* ── Radii ─────────────────────────────────────────────────────────────── */
+  /* Cards are softly rounded, never sharp. */
+  --eq-radius-sm: 6px;        /* small chips */
+  --eq-radius: 8px;           /* buttons, inputs */
+  --eq-radius-md: 12px;       /* tiles */
+  --eq-radius-lg: 16px;       /* cards */
+  --eq-radius-xl: 20px;       /* hero cards */
+  --eq-radius-full: 9999px;   /* pills, badges */
+
+  /* ── Spacing ───────────────────────────────────────────────────────────── */
+  --eq-space-1: 4px;
+  --eq-space-2: 8px;
+  --eq-space-3: 12px;
+  --eq-space-4: 16px;
+  --eq-space-5: 20px;
+  --eq-space-6: 24px;
+  --eq-space-8: 32px;
+  --eq-space-10: 40px;
+  --eq-space-12: 48px;
+
+  /* ── Shadows / glow ────────────────────────────────────────────────────── */
+  /* The "candlelight" — soft warm glow on focused / hero surfaces. */
+  --eq-shadow-card: 0 12px 30px -16px rgba(0, 0, 0, 0.6);
+  --eq-shadow-lift: 0 18px 50px -20px rgba(0, 0, 0, 0.8);
+  --eq-glow-amber: 0 0 0 1px rgba(251, 191, 36, 0.35),
+                   0 0 32px -8px rgba(245, 158, 11, 0.4);
+  --eq-glow-correct: 0 0 0 6px rgba(34, 197, 94, 0.35);
+  --eq-glow-wrong: 0 0 0 6px rgba(239, 68, 68, 0.35);
+
+  /* ── Borders ───────────────────────────────────────────────────────────── */
+  --eq-border-default: 1px solid var(--eq-ink-400);
+  --eq-border-story: 1px solid var(--eq-cyan-800);
+  --eq-border-grammar: 1px solid var(--eq-gold-600);
+  --eq-border-speed: 1px solid var(--eq-gold-600);
+
+  /* ── Motion ────────────────────────────────────────────────────────────── */
+  --eq-ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --eq-duration-fast: 150ms;
+  --eq-duration: 250ms;
+  --eq-duration-slow: 400ms;
+}
+
+/* ─── Semantic type roles ───────────────────────────────────────────────────
+ * Apply these via class. Keeps prose consistent across screens.
+ * Display roles use Cormorant for atmosphere; body roles stay on Inter.
+ * ────────────────────────────────────────────────────────────────────────── */
+
+.eq-stamp {
+  font-family: var(--eq-font-display);
+  font-weight: 600;
+  font-style: italic;
+  font-size: var(--eq-text-3xl);
+  line-height: 1.1;
+  letter-spacing: 0.005em;
+  color: var(--eq-fg-1);
+}
+
+.eq-mission-title {
+  font-family: var(--eq-font-display);
+  font-weight: 700;
+  font-size: var(--eq-text-2xl);
+  line-height: 1.15;
+  color: var(--eq-fg-1);
+}
+
+.eq-eyebrow {
+  font-family: var(--eq-font-body);
+  font-weight: 700;
+  font-size: var(--eq-text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.22em;
+  color: var(--eq-gold-300);
+}
+
+.eq-h1 {
+  font-family: var(--eq-font-body);
+  font-weight: 800;
+  font-size: var(--eq-text-3xl);
+  line-height: 1.15;
+  letter-spacing: -0.01em;
+  color: var(--eq-fg-1);
+}
+
+.eq-h2 {
+  font-family: var(--eq-font-body);
+  font-weight: 700;
+  font-size: var(--eq-text-xl);
+  line-height: 1.2;
+  color: var(--eq-fg-1);
+}
+
+.eq-h3 {
+  font-family: var(--eq-font-body);
+  font-weight: 600;
+  font-size: var(--eq-text-md);
+  line-height: 1.3;
+  color: var(--eq-fg-1);
+}
+
+.eq-body {
+  font-family: var(--eq-font-body);
+  font-weight: 400;
+  font-size: var(--eq-text-base);
+  line-height: 1.6;
+  color: var(--eq-fg-2);
+}
+
+.eq-prose {
+  font-family: var(--eq-font-body);
+  font-size: var(--eq-text-md);
+  line-height: 1.7;
+  color: var(--eq-fg-2);
+}
+
+.eq-de {
+  font-family: var(--eq-font-body);
+  font-style: italic;
+  font-size: var(--eq-text-sm);
+  line-height: 1.6;
+  color: var(--eq-fg-5);
+}
+
+.eq-meta {
+  font-family: var(--eq-font-body);
+  font-size: var(--eq-text-xs);
+  color: var(--eq-fg-5);
+}
+
+.eq-rule {
+  font-family: var(--eq-font-mono);
+  font-weight: 500;
+  font-size: var(--eq-text-base);
+  color: var(--eq-gold-200);
+}
+
+.eq-badge {
+  font-family: var(--eq-font-body);
+  font-weight: 700;
+  font-size: var(--eq-text-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.16em;
+  color: var(--eq-fg-1);
+}

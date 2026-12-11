@@ -1,0 +1,68 @@
+{
+  "v": 3,
+  "assetGroups": {
+    "illustrations": {
+      "files": {},
+      "name": "illustrations",
+      "order": []
+    },
+    "inspiration": {
+      "files": {},
+      "name": "inspiration",
+      "order": []
+    },
+    "notes": {
+      "files": {},
+      "name": "notes",
+      "order": []
+    },
+    "portraits": {
+      "files": {},
+      "name": "portraits",
+      "order": [],
+      "tile": "m"
+    },
+    "screenshots": {
+      "files": {},
+      "name": "screenshots",
+      "order": [],
+      "tile": "s"
+    },
+    "uploads": {
+      "files": {},
+      "name": "uploads",
+      "order": [],
+      "tile": "m"
+    }
+  },
+  "blobs": {},
+  "createdOnFiles": {
+    "at": "2026-11-11T10:08:54.023Z",
+    "v": 1
+  },
+  "docs": {
+    "readme": "project/README.md",
+    "sections": [
+      "project/ui_kits/web-app/README.md"
+    ]
+  },
+  "groups": [
+    "portraits",
+    "illustrations",
+    "inspiration",
+    "screenshots",
+    "uploads",
+    "notes"
+  ],
+  "layout": "files",
+  "libraries": [],
+  "namespace": "EnglishQuestDesignSystem_019e2c",
+  "sections": {},
+  "title": "English Quest Design System",
+  "lastChange": {
+    "by": "lxbt-projects",
+    "at": "2026-11-24T20:56:23Z",
+    "via": "Claude Code (cloud session)",
+    "note": "Welcome is full-bleed: the background art replaced the card. Spec rewritten; name buttons confirmed as eq-profile--lg, not a filled button."
+  }
+}
