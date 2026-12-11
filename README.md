@@ -41,8 +41,8 @@ each mission. Recurring characters guide kids through the exercises, combining
 language practice with reading and listening comprehension.
 
 <p align="center">
-  <img src="docs/screenshots/hero.jpg" width="49%" alt="The Welcome screen: pick a name, with the academy artwork behind it">
-  <img src="docs/screenshots/hub.jpg" width="49%" alt="The mission hub: six missions with their status, and the guide who speaks to you">
+  <img src="docs/screenshots/hero.jpg" width="54%" alt="The Welcome screen: pick a name, with the academy artwork behind it">
+  <img src="docs/screenshots/hub.jpg" width="39.7%" alt="The mission hub: six missions with their status, and the guide who speaks to you">
 </p>
 
 ### Interactive exercises
@@ -63,7 +63,8 @@ wrong.
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/grammar-panel.jpg" width="60%" alt="A grammar rule, English with the German underneath">
+  <img src="docs/screenshots/sentence-builder.jpg" width="49%" alt="Building a sentence from a word bank, with decoy tiles that belong in no correct sentence">
+  <img src="docs/screenshots/grammar-choice.jpg" width="49%" alt="A grammar exercise: pick the helper verb that fits the sentence">
 </p>
 
 ### Feedback as a learning opportunity
@@ -73,8 +74,8 @@ simply revealing the correct answer. The answer checker accommodates minor
 spelling mistakes, keeping the focus on learning the language.
 
 <p align="center">
-  <img src="docs/screenshots/feedback-wrong.jpg" width="49%" alt="A wrong answer: the correct word, and a line explaining why">
-  <img src="docs/screenshots/feedback-correct.jpg" width="49%" alt="A right answer, with its encouragement opener">
+  <img src="docs/screenshots/feedback-wrong.jpg" width="49%" alt="A wrong answer: the rule behind it, then the correct answer">
+  <img src="docs/screenshots/feedback-correct.jpg" width="49%" alt="A right answer, with its encouragement opener and the points earned">
 </p>
 
 ### Gamification
